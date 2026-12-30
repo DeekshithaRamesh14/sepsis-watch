@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    env_file: .env
+    ports: ["8000:8000"]
+    volumes: ["state:/state"]
+  dashboard:
+    build: .
+    command: streamlit run dashboard.py --server.address 0.0.0.0
+    healthcheck: {disable: true}
+    ports: ["8501:8501"]
+volumes:
+  state:

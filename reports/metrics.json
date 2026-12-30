@@ -1,0 +1,75 @@
+{
+  "source": "Synthetic demo data",
+  "hospital_A_test": {
+    "patients": 181,
+    "patient_hours": 7961,
+    "auroc": 0.9387036283721438,
+    "auroc_ci": [
+      0.879707778224941,
+      0.9855305379536965
+    ],
+    "auprc": 0.6859599288477513,
+    "prevalence": 0.026127370933299837,
+    "brier": 0.013254867071495322,
+    "utility": 0.722017587522814,
+    "alerts": {
+      "threshold": 0.6424452921252759,
+      "alerts_per_100_patient_days": 7.536741615374953,
+      "sensitivity": 0.5652173913043478,
+      "ppv": 0.56,
+      "median_lead_hours": 4.0,
+      "alerts": 25,
+      "septic_patients": 23
+    }
+  },
+  "hospital_B_external": {
+    "patients": 1080,
+    "patient_hours": 46573,
+    "auroc": 0.9609837784720968,
+    "auroc_ci": [
+      0.9508033333947342,
+      0.9719742772953462
+    ],
+    "auprc": 0.6177039041634251,
+    "prevalence": 0.02589483176948017,
+    "brier": 0.015637431689514356,
+    "utility": 0.7063401442307693,
+    "alerts": {
+      "threshold": 0.6424452921252759,
+      "alerts_per_100_patient_days": 4.225624288750993,
+      "sensitivity": 0.3333333333333333,
+      "ppv": 0.5365853658536586,
+      "median_lead_hours": 3.0,
+      "alerts": 82,
+      "septic_patients": 126
+    }
+  },
+  "hospital_B_local_threshold": {
+    "threshold": 0.2280671129897241,
+    "alerts_per_100_patient_days": 12.573808859210272,
+    "sensitivity": 0.6190476190476191,
+    "ppv": 0.430327868852459,
+    "median_lead_hours": 5.0,
+    "alerts": 244,
+    "septic_patients": 126
+  },
+  "sirs_on_B": {
+    "threshold": 2.0,
+    "alerts_per_100_patient_days": 108.7840594335774,
+    "sensitivity": 0.8492063492063492,
+    "ppv": 0.08810990052108006,
+    "median_lead_hours": 8.0,
+    "alerts": 2111,
+    "septic_patients": 126
+  },
+  "model_at_sirs_workload_on_B": {
+    "threshold": 0.012211668641421883,
+    "alerts_per_100_patient_days": 108.68099542653468,
+    "sensitivity": 0.9920634920634921,
+    "ppv": 0.11806543385490754,
+    "median_lead_hours": 9.0,
+    "alerts": 2109,
+    "septic_patients": 126
+  },
+  "model_version": "9d05caf56aae"
+}
